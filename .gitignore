@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw/private data
+data/raw/
+data/private/
+data/processed/
+*.xlsx
+*.xls
+*.csv
+
+# Trained models and generated outputs
+models/
+*.joblib
+*.pkl
+*.pickle
+figures/
+outputs/
+results/
+
+# Local configuration
+.env
+.env.*
+*.key
+*.pem
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*
